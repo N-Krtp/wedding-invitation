@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Düğünümüze Hoş Geldiniz</title>
+    </head>
+    <body>
+        <div id="giris-ekrani">
+            <div class="zarf-kapsayici" onclick="davetiyeyiAc()">
+                <div class="zarf">
+                    <div class="zarf-kapak">
+                        <div class="zarf-isimler">Fener & Bahçe</div>
+                    </div>
+                    <div class="zarf-kutu"></div>
+                    <div class="davetiye-kart">
+                        <h1>Mutluluğumuza Davetlisiniz</h1>
+                        <p>19 Temmuz 2027</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <header>
+            <div class="muzik-kutusu">
+                <audio id="arka-plan-muzik" src="dugun-muzigi.mp3" autoplay loop></audio>
+                <button id="muzik-btn" onclick="muzikCalDurdur()">Müziği Aç</button>
+            </div>
+            <h1>Fener & Bahçe</h1>
+            <p>Hayatımızı birleştireceğimiz bu özel günde sizleri de aramızda görmekten mutluluk duyarız.</p>
+            <h2>19 Temmuz 2027</h2>
+        </header>
+        <section id="sayac-alani">
+            <h2>Büyük Güne Kalan Zaman</h2>
+            <div id="sayac">
+                <span id="gun">0</span> Gün
+                <span id="saat">0</span> Saat
+                <span id="dakika">0</span> Dakika
+                <span id="saniye">0</span> Saniye
+            </div>
+        </section>
+        <section>
+            <h2>Düğün Bilgileri</h2>
+            <div>
+                <h3>Nikah & Kokteyl</h3>
+                <p><strong>Saat:</strong>19:00 - 20:00</p>
+                <p><strong>Yer:</strong>Fenerbahçe</p>
+                <p><strong>Adres:</strong>Kadıköy</p>
+            </div>
+            <div class="harita-kapsayici">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d34066.01035056157!2d29.026247448249848!3d41.002533456734554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab870784d1389%3A0x2bf4921764859e70!2sChobani%20Stadyumu%20Fenerbah%C3%A7e%20%C5%9E%C3%BCkr%C3%BC%20Saraco%C4%9Flu%20Spor%20Kompleksi!5e0!3m2!1str!2str!4v1785345675901!5m2!1str!2str" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" 
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            </div>
+            <div>
+                <h3>Eğlence</h3>
+                <p><strong>Saat:</strong>20:00 - 23:30</p>
+                <p><strong>Yer:</strong>Stad</p>
+            </div>
+        </section>
+        <section>
+    <h2>Katılım Durumu (LCV)</h2>
+    <p>Lütfen katılım durumunuzu en geç 15 Ağustos'a kadar bize bildirin.</p>
+
+    <form id="lcv-formu" action="https://api.sheetmonkey.io/form/9LSJr9KrYiTH72iCb4Tw7r" method="POST">
+        <div>
+            <label for="isim">Adınız Soyadınız:</label><br>
+            <input type="text" id="isim" name="isim" required placeholder="Örn: Nazır Karatepe">
+        </div>
+
+        <div>
+            <p>Düğünümüze katılabilecek misiniz?</p>
+            <input type="radio" id="katiliyorum" name="katilim_durumu" value="evet" checked>
+            <label for="katiliyorum">Memnuniyetle katılıyorum.</label><br>
+
+            <input type="radio" id="katilamiyorum" name="katilim_durumu" value="hayir">
+            <label for="katilamiyorum">Maalesef katılamıyorum.</label>
+        </div>
+
+        <div>
+            <label for="kisi_sayisi">Kaç kişi katılacaksınız?</label><br>
+            <input type="number" id="kisi_sayisi" name="kisi_sayisi" min="1" max="5" value="1">
+        </div>
+
+        <div>
+            <label for="not">Bize iletmek istediğiniz bir not var mı?</label><br>
+            <textarea id="not" name="not" rows="4" placeholder="Varsa beslenme tercihleriniz veya iyi dilekleriniz.."></textarea>
+        </div>
+
+        <button type="submit">Formu Gönder</button>
+    </form>
+</section>
+        <script src="script.js"></script>
+    </body>
+</html>
